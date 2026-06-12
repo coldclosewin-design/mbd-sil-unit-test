@@ -1,0 +1,15 @@
+time,In_VehSpeed,In_LightSwitch,In_BodyState.IgnOn,EXP_Out_LowbeamReq,EXP_Out_DiagStatus
+#TYPE,double,uint8,boolean,boolean,uint8
+#ABSTOL,0.01,0,0,0,0
+#RELTOL,0,0,0,0,0
+#PARAM,K_DebounceTime_ms,500,,,
+0.000,0,0,0,0,0
+0.005,0,0,1,0,0
+0.010,10.5,1,1,0,0
+0.015,10.5,1,1,0,0
+0.100,10.5,1,1,0,0
+0.250,10.5,1,1,0,0
+0.505,10.5,1,1,1,0
+0.510,10.5,1,1,1,0
+0.515,10.5,0,1,1,0
+0.520,10.5,0,1,0,0
